@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm George 👋
 
-<!--
-**georgek66/georgek66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate with an interest in backend development and web applications.
 
-Here are some ideas to get you started:
+## 🛠 Technologies
+- PHP
+- Laravel
+- PostgreSQL
+- Java
+- HTML, CSS, JavaScript
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Project: LeakLine
+
+LeakLine is a web-based water leak management platform developed as my bachelor thesis project.
+
+Key features:
+- Citizen water leak reporting
+- Role-based access control (RBAC)
+- Coordinator and technician dashboards
+- Incident assignment and tracking
+- Reporting and analytics
+- Geospatial incident management
+
+## 🌱 Currently Learning
+- Java
+- Spring Boot
+- Data Structures & Algorithms
+
+## 📫 Contact
+- LinkedIn: https://www.linkedin.com/in/giwrgos-karapatakis/
